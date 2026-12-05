@@ -13,7 +13,7 @@ export const site: SiteConfig = {
     colors: { accent: "#c4606c" },
   },
   logo: "/images/logo.jpg",
-  showNameWithLogo: false,
+  showNameWithLogo: true,
 
   hero: {
     eyebrow: "Balloon styling in Mississauga",
